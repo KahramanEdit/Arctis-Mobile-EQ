@@ -30,7 +30,7 @@ Whether you want to boost the bass, fine-tune the mids, or adjust the Q-factor (
 *   **Gain & Q-Factor:** Control both the volume (Gain) and the width (Q-Factor) of each band.
 *   **Modern UI:** A clean, light-themed interface with responsive sliders.
 *   **Live Logs:** Built-in log viewer to see exactly when the EQ data is injected.
-*   **Seamless Injection:** Hooks directly into the `Nova3BTService` to modify the `Nova3Filter` objects before they are sent to the hardware.
+*   **Seamless Injection:** Your custom preset is applied in place of the stock preset before it is sent to the headset.
 
 ## 📱 Compatibility
 
